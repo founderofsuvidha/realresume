@@ -28,8 +28,8 @@ if (isset($_GET['nxtcur'])) {
 
 // thanksmygov.com/run-resume is a Praivate License project, the code is not open source, but this proxy script is a simple passthrough to allow the resume builder to fetch data from the same domain without CORS issues. It also includes some basic logging and debugging features that can be enabled via query parameters.
 
-$builderBase = 'https://thanksmygov.com';
-$allowedDomainSuffix = 'thanksmygov.com';
+$builderBase = 'https://t5t.lol';
+$allowedDomainSuffix = 't5t.lol';
 
 $debugMode = isset($_GET['debug']) && $_GET['debug'] !== '0';
 
