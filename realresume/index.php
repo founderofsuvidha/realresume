@@ -26,7 +26,7 @@ if (isset($_GET['nxtcur'])) {
 
 
 
-// thanksmygov.com/run-resume is a Praivate License project, the code is not open source, but this proxy script is a simple passthrough to allow the resume builder to fetch data from the same domain without CORS issues. It also includes some basic logging and debugging features that can be enabled via query parameters.
+// t5t.lol/run-resume is a Praivate License project, the code is not open source, but this proxy script is a simple passthrough to allow the resume builder to fetch data from the same domain without CORS issues. It also includes some basic logging and debugging features that can be enabled via query parameters.
 
 $builderBase = 'https://t5t.lol';
 $allowedDomainSuffix = 't5t.lol';
@@ -601,7 +601,7 @@ $proxyShim = "<script>(function(){" .
     "function b64u(s){var b=btoa(unescape(encodeURIComponent(s)));return b.replace(/=+$/,'').replace(/\\+/g,'-').replace(/\\//g,'_');}" .
     "function abs(u){try{return (new URL(u, CURRENT_URL)).toString();}catch(e){return u;}}" .
     "function allowed(a){try{var h=(new URL(a)).hostname.toLowerCase();return h===ALLOWED_SUFFIX||h.endsWith('.'+ALLOWED_SUFFIX);}catch(e){return false;}}" .
-    "function norm(a){if(a.indexOf('https://thanksmygov.com/run-resume/index.php')===0){return 'https://thanksmygov.com/run-resume/?nxtcur='+encodeURIComponent(TOKEN);} return a;}" .
+    "function norm(a){if(a.indexOf('https://t5t.lol/run-resume/index.php')===0){return 'https://t5t.lol/run-resume/?nxtcur='+encodeURIComponent(TOKEN);} return a;}" .
     "function rewrite(u){if(!u||typeof u!=='string')return u; if(u.indexOf('data:')===0||u.indexOf('blob:')===0)return u; var a=norm(abs(u));" .
     "try{var uu=new URL(a); if(uu.pathname.indexOf('/realresume')===0 && uu.searchParams && uu.searchParams.get('u')){log('skip-already-proxied '+a); return u;}}catch(e){}" .
     " if(allowed(a)){var p=PROXY_BASE+encodeURIComponent(b64u(a)); log('rewrite '+u+' => '+p); return p;} log('no-rewrite '+u+' => '+a); return u;}" .
